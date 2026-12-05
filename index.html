@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Любимому Тимоше ♥</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Падающие сердечки -->
+  <div class="hearts" id="hearts"></div>
+
+  <!-- ПЕРВАЯ СТРАНИЦА: ОТКРЫТКА -->
+  <main id="letterPage" class="page active">
+
+    <div class="intro">
+      <p class="small-title">Маленький подарок для тебя</p>
+      <h1>Любимому Тимоше <span>♥</span></h1>
+      <p class="subtitle">У меня есть кое-что для тебя...</p>
+    </div>
+
+    <div class="envelope-area">
+
+      <div class="letter-card" id="letterCard">
+
+        <div class="paper-decoration"></div>
+
+        <div class="letter-content" id="letterContent">
+          <p class="letter-heading">Мой любимый Тимоша,</p>
+
+          <p>
+            Знаешь, как сильно я тебя люблю?
+            С тобой мне всегда тепло и спокойно.
+            Спасибо, что ты рядом.
+            Ты делаешь мои дни особенными.
+          </p>
+
+          <p class="letter-ending">
+            Это маленькая часть того, что я хочу тебе сказать.
+          </p>
+
+          <p class="signature">Твоя Илона ♥</p>
+
+          <button class="continue-button" id="continueButton">
+            Посмотреть нашу историю →
+          </button>
+        </div>
+
+        <div class="seal" id="seal">
+          <span>♥</span>
+        </div>
+
+        <p class="open-hint" id="openHint">Нажми на печать</p>
+
+      </div>
+
+    </div>
+
+    <p class="bottom-note">Сделано с любовью ♥</p>
+
+  </main>
+
+
+  <!-- ВТОРАЯ СТРАНИЦА: НАША ИСТОРИЯ -->
+  <main id="storyPage" class="page">
+
+    <header class="story-header">
+      <button class="back-button" id="backButton">← К письму</button>
+
+      <p class="small-title">Наша маленькая вселенная</p>
+      <h1>Наша история <span>♥</span></h1>
+      <p class="subtitle">Всё началось с одной встречи...</p>
+    </header>
+
+
+    <!-- СЧЁТЧИК -->
+    <section class="counter-section">
+
+      <p class="section-label">С МОМЕНТА НАШЕГО ЗНАКОМСТВА</p>
+
+      <div class="date-info">
+        13 февраля 2026 года · 13:00
+      </div>
+
+      <div class="counter" id="counter">
+
+        <div class="time-box">
+          <span id="days">0</span>
+          <small>дней</small>
+        </div>
+
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>часов</small>
+        </div>
+
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>минут</small>
+        </div>
+
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>секунд</small>
+        </div>
+
+      </div>
+
+      <p class="counter-caption">
+        И наша история продолжается каждую секунду ♥
+      </p>
+
+    </section>
+
+
+    <!-- ЗВЁЗДНОЕ НЕБО -->
+    <section class="sky-section">
+
+      <p class="section-label">ОДНО НЕБО НА ДВОИХ</p>
+
+      <h2>В тот самый день...</h2>
+
+      <div class="sky-card">
+
+        <img
+          src="images/sky.jpg"
+          alt="Звёздное небо в день нашего знакомства"
+          class="sky-image"
+        >
+
+        <div class="sky-caption">
+          <p class="sky-date">13 · 02 · 2026</p>
+
+          <h3>Именно в этот день</h3>
+
+          <p>
+            Где-то под этим небом мы встретились.
+            И началась история, которую теперь
+            я хочу сохранить навсегда.
+          </p>
+
+          <span>Астана, Казахстан</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ФОТОАЛЬБОМ -->
+    <section class="gallery-section">
+
+      <p class="section-label">НАШИ МАЛЕНЬКИЕ МОМЕНТЫ</p>
+
+      <h2>То, что хочется сохранить</h2>
+
+      <p class="gallery-description">
+        Каждая фотография хранит свою историю.
+        Нажми на неё ♥
+      </p>
+
+      <div class="polaroid-gallery">
+
+        <button class="polaroid" data-photo="0">
+          <img src="images/photo1.jpg" alt="Наше первое воспоминание">
+          <span>Где мы лежим</span>
+          <small>♥</small>
+        </button>
+
+        <button class="polaroid tilted" data-photo="1">
+          <img src="images/photo2.jpg" alt="Совместная поездка">
+          <span>Где мы едем с рыбалки</span>
+          <small>♥</small>
+        </button>
+
+        <button class="polaroid tilted-left" data-photo="2">
+          <img src="images/photo3.jpg" alt="Наш весёлый вечер">
+          <span>Где мы немношко глупые</span>
+          <small>♥</small>
+        </button>
+
+        <button class="polaroid" data-photo="3">
+          <img src="images/photo4.jpg" alt="Наше время вместе">
+          <span>Где мы просто рядом</span>
+          <small>♥</small>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <footer class="story-footer">
+      <p>Спасибо, что ты есть в моей жизни.</p>
+      <span>С любовью, Илона ♥</span>
+    </footer>
+
+  </main>
+
+
+  <!-- УВЕЛИЧЕННАЯ ФОТОГРАФИЯ -->
+  <div class="photo-modal" id="photoModal">
+
+    <button class="close-modal" id="closeModal">×</button>
+
+    <div class="modal-polaroid">
+
+      <img id="modalImage" src="" alt="Наше воспоминание">
+
+      <h3 id="modalTitle"></h3>
+
+      <p id="modalDescription"></p>
+
+      <span>♥</span>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
